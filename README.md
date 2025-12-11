@@ -10,6 +10,12 @@ https://github.com/Godswork4/web3heaven-architect
 ## Wake the Brain (Agent)
 ```bash
 cd heaven-agent/example/heaven-architecture
+
 pnpm install
 # Starts the agent on [http://127.0.0.1:8787](http://127.0.0.1:8787)
 npx wrangler dev --local
+
+### Step 2: clone this repo and
+npm insntall
+
+Start the ui on [http://localhost/3000] with npm run dev
